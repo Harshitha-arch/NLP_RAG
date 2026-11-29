@@ -1,0 +1,29 @@
+arxiv_id,short_name,group,expected_title
+1409.0473,Bahdanau attention,1 Origins of attention,Neural Machine Translation by Jointly Learning to Align and Translate
+1706.03762,Transformer,1 Origins of attention,Attention Is All You Need
+1810.04805,BERT,2 Encoders,BERT: Pre-training of Deep Bidirectional Transformers
+1907.11692,RoBERTa,2 Encoders,RoBERTa: A Robustly Optimized BERT Pretraining Approach
+1909.11942,ALBERT,2 Encoders,ALBERT: A Lite BERT
+1910.01108,DistilBERT,2 Encoders,"DistilBERT, a distilled version of BERT"
+2003.10555,ELECTRA,2 Encoders,ELECTRA: Pre-training Text Encoders as Discriminators
+1910.10683,T5,3 Decoders and seq2seq,Exploring the Limits of Transfer Learning
+2005.14165,GPT-3,3 Decoders and seq2seq,Language Models are Few-Shot Learners
+2001.08361,Scaling laws,3 Decoders and seq2seq,Scaling Laws for Neural Language Models
+2302.13971,LLaMA,3 Decoders and seq2seq,LLaMA: Open and Efficient Foundation Language Models
+1901.02860,Transformer-XL,4 Long context,Transformer-XL
+1904.10509,Sparse Transformer,4 Long context,Generating Long Sequences with Sparse Transformers
+2004.05150,Longformer,4 Long context,Longformer: The Long-Document Transformer
+2007.14062,BigBird,4 Long context,Big Bird: Transformers for Longer Sequences
+2001.04451,Reformer,5 Efficient attention,Reformer: The Efficient Transformer
+2006.04768,Linformer,5 Efficient attention,Linformer: Self-Attention with Linear Complexity
+2006.16236,Linear attention,5 Efficient attention,Transformers are RNNs
+2009.14794,Performer,5 Efficient attention,Rethinking Attention with Performers
+2009.06732,Efficient survey,5 Efficient attention,Efficient Transformers: A Survey
+2011.04006,Long Range Arena,5 Efficient attention,Long Range Arena
+2205.14135,FlashAttention,6 Fast inference,FlashAttention: Fast and Memory-Efficient Exact Attention
+1911.02150,Multi-query attn,6 Fast inference,Fast Transformer Decoding: One Write-Head is All You Need
+2305.13245,GQA,6 Fast inference,GQA: Training Generalized Multi-Query Transformer Models
+2104.09864,RoFormer (RoPE),7 Position encoding,RoFormer: Enhanced Transformer with Rotary Position Embedding
+2108.12409,ALiBi,7 Position encoding,"Train Short, Test Long"
+2111.00396,S4,8 Beyond attention,Efficiently Modeling Long Sequences with Structured State Spaces
+2312.00752,Mamba,8 Beyond attention,Mamba: Linear-Time Sequence Modeling with Selective State Spaces
