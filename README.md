@@ -11,9 +11,9 @@ Question → **Retrieval** (find the best chunks) → **Generation** (LLM answer
 | Folder | Part | Member |
 |---|---|---|
 | `1_data/` | Papers, cleaning, chunking, dataset documentation, problem statement | Harshitha |
-| `2_retrieval/` | BM25, dense retrieval, vector index | Member 2 |
-| `3_generation/` | LLM, prompt with citations, "not found" behaviour | Member 3 |
-| `4_evaluation/` | Question set, metrics, error analysis | Member 4 |
+| `2_retrieval/` | BM25, dense retrieval, vector index | Anaya |
+| `3_generation/` | LLM, prompt with citations, "not found" behaviour | Aaryaveer |
+| `4_evaluation/` | Question set, metrics, error analysis | Yuvraj |
 
 ## 1. Data (`1_data/`)
 
